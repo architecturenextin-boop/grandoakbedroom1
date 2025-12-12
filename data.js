@@ -1,8 +1,8 @@
 var APP_DATA = {
   "scenes": [
     {
-      "id": "0-bedroom-1",
-      "name": "BEDROOM 1",
+      "id": "0-boy-room",
+      "name": "boy room",
       "levels": [
         {
           "tileSize": 256,
